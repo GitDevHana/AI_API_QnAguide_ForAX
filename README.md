@@ -281,8 +281,3 @@ pytest --cov=app --cov-report=html
 | DB 연결 실패 | Docker 컨테이너 순서 | `db` healthcheck 확인 |
 | AI 호출 timeout | 네트워크 또는 모델 응답 지연 | `AI_TIMEOUT_SECONDS` 늘리기 |
 
----
-
-## 이력서 한 줄 요약
-
-> FastAPI, PostgreSQL, Redis 기반으로 고객 문의 관리 시스템을 구현하고, AI API를 연동해 문의 분류·요약·긴급도 판단·답변 초안 생성을 자동화했습니다. 비동기 작업, JWT 인증, 프롬프트 버전 관리, AI 사용 비용 추적, 관리자 리뷰 기능을 포함해 운영 가능한 형태로 설계했습니다.
